@@ -214,7 +214,7 @@
     "href": "software/2026-08-19-starting-dyn4cast/index.html#citation",
     "title": "Starting Dyn4cast",
     "section": "Citation",
-    "text": "Citation\nThe citation information for this package can be obtained easily when you run citation(\"Dyn4cast\") in your R console.\n\n## To cite package 'Dyn4cast' in publications use:\n## \n##   Nmadu J (2026). _Dyn4cast: Dynamic Modeling and Machine Learning\n##   Environment_. doi:10.32614/CRAN.package.Dyn4cast\n##   &lt;https://doi.org/10.32614/CRAN.package.Dyn4cast&gt;. R package version\n##   11.11.26, &lt;https://jobnmadu.github.io/Dyn4cast/&gt;.\n## \n## A BibTeX entry for LaTeX users is\n## \n##   @Manual{,\n##     title = {Dyn4cast: Dynamic Modeling and Machine Learning Environment},\n##     note = {R package version 11.11.26},\n##     author = {Job Nmadu},\n##     year = {2026},\n##     doi = {10.32614/CRAN.package.Dyn4cast},\n##     url = {https://jobnmadu.github.io/Dyn4cast/},\n##   }"
+    "text": "Citation\nThe citation information for this package can be obtained easily when you run citation(\"Dyn4cast\") in your R console.\n\n## To cite Dyn4cast in publications, please use\n## \n##   Nmadu, J. (2026). Dyn4cast: Dynamic Modeling and Machine Learning\n##   Environment. CRAN R package., doi:10.32614/CRAN.package.Dyn4cast\n## \n## A BibTeX entry for LaTeX users is\n## \n##   @Manual{,\n##     author = {Job Nmadu},\n##     title = {Dyn4cast: Dynamic Modeling and Machine Learning Environment},\n##     note = {R package},\n##     publisher = {CRAN},\n##     year = {2026},\n##     doi = {10.32614/CRAN.package.Dyn4cast},\n##     url = {https://jobnmadu.github.io/Dyn4cast/},\n##   }"
   },
   {
     "objectID": "software/2026-08-12-dyn4cast-environment/index.html",
