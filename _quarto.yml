@@ -13,7 +13,7 @@ website:
       - cv.qmd
       - publications.qmd
       - blog.qmd
-      - software.qmd
+      - dyn4cast.qmd
       - posts.qmd
       - contact.qmd
 

@@ -1,7 +1,7 @@
 ---
-title: "Software"
+title: "Dyn4cast"
 listing: 
-  contents: software
+  contents: dyn4cast
   type: grid
   sort: "date desc" 
   categories: true 

@@ -10,7 +10,7 @@ author:
 date: 2026-08-19
 categories: [R, Dyn4cast, Data Science, Econometrics]
 citation:
-  url: https://jobnmadu.github.io/software/2026-08-12-starting-dyn4cast/
+  url: https://jobnmadu.github.io/dyn4cast/2026-08-12-starting-dyn4cast/
 slug: starting-dyn4cast
 image: logo.png
 draft: false
