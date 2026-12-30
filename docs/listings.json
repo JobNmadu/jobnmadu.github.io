@@ -9,12 +9,11 @@
     ]
   },
   {
-    "listing": "/cv.html",
-    "items": []
-  },
-  {
-    "listing": "/blog.html",
-    "items": []
+    "listing": "/likertsuite.html",
+    "items": [
+      "/likertsuite/2026-12-29-starting-likertsuite/index.html",
+      "/likertsuite/2026-12-29-likertsuite-environment/index.html"
+    ]
   },
   {
     "listing": "/dyn4cast.html",
@@ -22,6 +21,14 @@
       "/dyn4cast/2026-08-19-starting-dyn4cast/index.html",
       "/dyn4cast/2026-08-12-dyn4cast-environment/index.html"
     ]
+  },
+  {
+    "listing": "/blog.html",
+    "items": []
+  },
+  {
+    "listing": "/cv.html",
+    "items": []
   },
   {
     "listing": "/posts.html",

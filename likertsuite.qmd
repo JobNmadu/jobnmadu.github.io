@@ -1,0 +1,9 @@
+---
+title: "Likert suite"
+listing: 
+  contents: likertsuite
+  type: grid
+  sort: "date desc" 
+  categories: true 
+---
+

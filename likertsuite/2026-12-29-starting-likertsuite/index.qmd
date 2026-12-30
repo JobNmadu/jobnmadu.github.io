@@ -1,0 +1,100 @@
+---
+title: "Starting likertsuite"
+description: "An overview of installation procedures."
+author:
+  - name: Job Nmadu
+    url: https://jobnmadu.github.io/
+    orcid: 0000-0002-1320-8957
+    affiliation: Federal University of Technology, Minna, Nigeria
+    affiliation-url: https://staff.futminna.edu.ng/job-nmadu-97c300fa
+date: 2026-08-19
+categories: [R, Likert suite, Data Science, Statistics]
+citation:
+  url: https://jobnmadu.github.io/likertsuite/2026-08-12-starting-likertsuite/
+slug: starting-likertsuite
+image: oldlace2.png
+draft: false
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(tidy      = "styler",
+                      fig.align = "center",
+                      comment   = NA,
+                      warning   = FALSE,
+                      error     = FALSE,
+                      message   = FALSE,
+                      collapse  = TRUE,
+                      out.width = "100%",
+                      dev = "ragg_png", #<- prevent default Windows device to
+                      # render plots
+                      dpi       = 132,
+                      echo      = FALSE)
+```
+
+
+```{r setup}
+old_options <- options(scipen = 999, digits = 2)
+on.exit(options(old_options))
+
+olds <- options(rmarkdown.html_vignette.check_title = FALSE)
+on.exit(options(olds))
+
+library(likertsuite)
+library(tidyverse, quietly = T)
+```
+
+## Installation
+
+`likertsuite` is on development but very functional and stable and is actively being watched for any issue.
+
+<!-- badges: start -->
+
+[![R-CMD-check](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml)
+[![registry status badge](https://jobnmadu.r-universe.dev/badges/:registry)](https://jobnmadu.r-universe.dev/)
+[![name status badge](https://jobnmadu.r-universe.dev/badges/:name)](https://jobnmadu.r-universe.dev/)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/JobNmadu/likertsuite?color=green)](https://github.com/JobNmadu/likertsuite/releases/)
+[![codecov](https://codecov.io/gh/JobNmadu/likertsuite/graph/badge.svg?token=RYV9KWHBN5)](https://app.codecov.io/gh/JobNmadu/likertsuite)
+[![lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![downloads](https://cranlogs.r-pkg.org/badges/grand-total/likertsuite)](https://r-pkg.org/pkg/likertsuite)
+
+<!-- badges: end -->
+
+When released, the version of _likertsuite_ can be installed from *CRAN*. The canonical form for  *CRAN* is:
+
+```
+install.packages("likertsuite")
+```
+
+To install the development version of `likertsuite` from [GitHub](https://github.com/JobNmadu/likertsuite), use the following canonical form:
+ 
+```{r github, echo = TRUE, eval = FALSE}
+
+# install.packages("devtools")
+pak::pak("JobNmadu/likertsuite")
+```
+
+The development version can also be installed through [r-universe](https://jobnmadu.r-universe.dev/likertsuite). Use the form:
+
+```{r universe, echo = TRUE, eval = FALSE}
+
+install.packages("likertsuite", repos = c("https://jobnmadu.r-universe.dev", "https://cloud.r-project.org"))
+```
+
+## Suggested packages
+
+Suggested packages may need to be installed if not already installed on your machine. Some of the packages are listed below:
+
+```{r install-suggested, echo = TRUE, eval = FALSE}
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
+```
+
+## Citation
+
+The citation information for this package can be obtained easily when you run `citation("likertsuite")` in your `R` console.
+
+```{r citation, warning = FALSE}
+
+citation("likertsuite")
+
+```
